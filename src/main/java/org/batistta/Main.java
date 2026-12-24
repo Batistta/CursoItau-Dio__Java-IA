@@ -8,5 +8,6 @@ public class Main {
         Exercicios.ExibirIdade();
         Exercicios.areaQuadrado();
         Exercicios.areaRetangulo();
+        Exercicios.diferencaIdade();
         }
     }

@@ -2,7 +2,6 @@ package org.batistta;
 
 import java.util.*;
 import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 public class Exercicios {
     static Scanner input = new Scanner(System.in);
@@ -55,4 +54,17 @@ public class Exercicios {
     }
 
     /*4-Escreva um código que receba o nome e a idade de 2 pessoas e imprima a diferença de idade entre elas*/
+    public static void diferencaIdade() {
+        separador();
+        System.out.println("Informe o nome e idade da primeira pessoa (nome-idade)");
+        List<String> pessoa1 = Arrays.stream(input.nextLine().split("-")).toList();
+        System.out.println("Informe o nome e idade da segunda pessoa (nome-idade)");
+        List<String> pessoa2 = Arrays.stream(input.nextLine().split("-")).toList();
+        List<Integer> idades = Arrays.asList(Integer.parseInt(pessoa1.get(1)), Integer.parseInt(pessoa2.get(1)));
+        System.out.printf("A diferenca de idade entre %s (%s) e %s (%s) é de %d \n", pessoa1.get(0), pessoa1.get(1), pessoa2.get(0), pessoa2.get(1),
+                idades.get(0).equals(idades.get(1)) ?
+                        0:Math.max(idades.get(0), idades.get(1)) - Math.min(idades.get(0), idades.get(1))
+        );
+        separador();
+    }
 }
