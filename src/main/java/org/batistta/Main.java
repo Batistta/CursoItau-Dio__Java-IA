@@ -5,9 +5,12 @@ public class Main {
 
 
     public static void main(String[] args) {
-        Exercicios.ExibirIdade();
-        Exercicios.areaQuadrado();
-        Exercicios.areaRetangulo();
-        Exercicios.diferencaIdade();
+        // Fundamentos da linguagem de programação Java
+//        ExerciciosFundamentos.ExibirIdade();
+//        ExerciciosFundamentos.areaQuadrado();
+//        ExerciciosFundamentos.areaRetangulo();
+//        ExerciciosFundamentos.diferencaIdade();
+
+        // Estruturas de Controle em Java
         }
     }

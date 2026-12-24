@@ -3,7 +3,7 @@ package org.batistta;
 import java.util.*;
 import java.util.stream.Collectors;
 
-public class Exercicios {
+public class ExerciciosFundamentos {
     static Scanner input = new Scanner(System.in);
 
     public static void separador(){
