@@ -12,8 +12,7 @@ public class ExerciciosFundamentos {
         System.out.println("");
     }
 
-    /* 1- Escreva um código que receba o nome e o ano de nascimento de alguém e imprima na tela a seguinte mensagem:
-    "Olá 'Fulano' você tem 'X' anos".*/
+
 
     public static void ExibirIdade(){
         separador();
@@ -25,8 +24,6 @@ public class ExerciciosFundamentos {
         separador();
     }
 
-    /*2- Escreva um código que receba o tamanho do lado de um quadrado, calcule sua área e exiba na tela
-      (fórmula: área=lado X lado)*/
     public static void areaQuadrado(){
         separador();
         System.out.print("Informe o tamanho da lateral do quadrado>>");
@@ -36,8 +33,6 @@ public class ExerciciosFundamentos {
         separador();
     }
 
-    /*3-Escreva um código que receba a base e a altura de um retângulo, calcule sua área e exiba na tela
-      (fórmula: área=base X altura)*/
     public static void areaRetangulo(){
         separador();
         System.out.print("Informe o tamanho da lateral do retângulo ({comprimento}X{largura})>>");
@@ -53,7 +48,6 @@ public class ExerciciosFundamentos {
         separador();
     }
 
-    /*4-Escreva um código que receba o nome e a idade de 2 pessoas e imprima a diferença de idade entre elas*/
     public static void diferencaIdade() {
         separador();
         System.out.println("Informe o nome e idade da primeira pessoa (nome-idade)");
