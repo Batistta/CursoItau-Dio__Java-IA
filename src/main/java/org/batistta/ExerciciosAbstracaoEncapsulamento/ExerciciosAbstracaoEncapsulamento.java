@@ -9,7 +9,31 @@ public class ExerciciosAbstracaoEncapsulamento {
         conta.pagarBoleto(new BigDecimal("790"));
         conta.deposito(new BigDecimal("900.00"));
     }
-    public static void testeCarro(){
-
+    public static void testeCarro() {
+        Carro carro = new Carro();
+        carro.consultarEstado();
+        carro.ligar();
+        carro.trocarMarcha(1);
+        for (int i = 0; i < 20; i++) {
+            carro.acelerar();
+        }
+        carro.consultarEstado();
+        carro.trocarMarcha(2);
+        for (int i = 0; i < 20; i++) {
+            carro.acelerar();
+        }
+        carro.consultarEstado();
+        carro.frear();
+        carro.virar("esquerda");
+        carro.virar("direita");
+        carro.consultarEstado();
+        carro.desligar();
+        carro.trocarMarcha(1);
+        for (int i = 0; i < 20; i++) {
+            carro.frear();
+        }
+        carro.trocarMarcha(0);
+        carro.desligar();
+        carro.consultarEstado();
     }
 }
