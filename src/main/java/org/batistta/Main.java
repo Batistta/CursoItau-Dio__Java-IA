@@ -1,6 +1,11 @@
 package org.batistta;
 
 
+import org.batistta.ExerciciosAbstracaoEncapsulamento.ContaBancaria;
+import org.batistta.ExerciciosAbstracaoEncapsulamento.ExerciciosAbstracaoEncapsulamento;
+
+import java.math.BigDecimal;
+
 public class Main {
 
 
@@ -16,5 +21,7 @@ public class Main {
         //ExerciciosEstruturasControle.calculadoraImc();
         //ExerciciosEstruturasControle.listaDeParesOuImpares();
         //ExerciciosEstruturasControle.checagemNumeroMaior();
+
+        //ExerciciosAbstracaoEncapsulamento.testeConta();
         }
     }
