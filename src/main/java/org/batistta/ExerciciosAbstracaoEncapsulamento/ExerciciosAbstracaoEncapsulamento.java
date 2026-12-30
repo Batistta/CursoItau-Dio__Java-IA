@@ -36,4 +36,20 @@ public class ExerciciosAbstracaoEncapsulamento {
         carro.desligar();
         carro.consultarEstado();
     }
+    public static void testeMaquina() {
+        MaquinaDeBanho maquina = new MaquinaDeBanho();
+
+        maquina.abastecerAgua();
+        maquina.abastecerShampoo();
+
+        maquina.adicionarAnimal();
+        maquina.banho();
+        maquina.removerAnimal();
+
+        maquina.consultarRecursos();
+        System.out.println("\nAnimal presente: " + maquina.verificarPresencaAnimal());
+
+        maquina.limparMaquina();
+        maquina.consultarRecursos();
+    }
 }
